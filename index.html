@@ -1,6 +1,88 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ketan Gemoy: ketan bulat empat rasa, bisa ditambah mangga, keju, dan Oreo. Pesan lewat WhatsApp.">
+  <title>Ketan Gemoy</title>
+  <link rel="icon" href="img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#atas">Ketan Gemoy</a>
+    <button class="cart-button" id="cartButton" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8Zm4 3V7a3 3 0 0 1 6 0v4"/></svg>
+      Keranjang
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main id="atas">
+    <section class="hero">
+      <div>
+        <h1>Bulat, lembut, dan siap kamu racik sendiri.</h1>
+        <p>Pilih satu dari empat rasa, lalu tambah mangga, keju, atau Oreo. Mulai dari Rp&nbsp;8.000.</p>
+        <a class="button" href="#menu">Pilih rasa</a>
+      </div>
+      <button class="mascot" id="mascot" type="button" aria-label="Pencet ketannya">
+        <img src="img/logo.webp" alt="" width="1024" height="558">
+      </button>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <h2>Menu</h2>
+      <div class="menu" id="menuList"></div>
+      <noscript>Aktifkan JavaScript untuk memesan, atau hubungi kami lewat WhatsApp di 0895-3727-74329.</noscript>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Ada pertanyaan? Hubungi kami.</p>
+    <a href="https://wa.me/62895372774329" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.instagram.com/ketangemoy" target="_blank" rel="noopener">Instagram @ketangemoy</a>
+  </footer>
+
+  <dialog class="cart" id="cart" aria-labelledby="cartTitle">
+    <div class="cart-head">
+      <h2 id="cartTitle">Keranjang</h2>
+      <button class="icon-button" id="closeCart" type="button" aria-label="Tutup keranjang">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <p>Keranjangmu masih kosong.</p>
+      <button class="button" id="backToMenu" type="button">Pilih rasa</button>
+    </div>
+
+    <div class="cart-filled" id="cartFilled" hidden>
+      <ul class="cart-items" id="cartItems"></ul>
+      <p class="total">Total <strong id="total">Rp 0</strong></p>
+
+      <form id="orderForm">
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" autocomplete="name" pattern=".*\S.*" title="Isi nama kamu" required>
+        <label for="wa">Nomor WhatsApp</label>
+        <input id="wa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="081234567890" pattern="\+?[0-9 \-]{9,17}" title="Isi dengan angka, misalnya 081234567890" required>
+        <label for="alamat">Alamat</label>
+        <textarea id="alamat" name="alamat" rows="2" autocomplete="street-address" required></textarea>
+        <button class="button">Pesan lewat WhatsApp</button>
+      </form>
+    </div>
+  </dialog>
+
+  <p class="visually-hidden" id="status" role="status"></p>
+</body>
+</html>
+=======
+<!DOCTYPE html>
+<html lang="id">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ketan Gemoy</title>
